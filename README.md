@@ -23,4 +23,5 @@ Dilarang dipake buat hal ilegal. Kita White Hat, bukan Black Hat m wkwk
 - [ ] Update tiap hari m wkwk
 
 Dibuat dengan ☕ + niat belajar sama Virdaus-Toxic 
-ai nya ada di garis 3 sebelah kiri
+pencet garis 3 sebelah kiri yang kotak ada 3 garis kayak = tapi tibggal tambahin satu garis lagi diatas nya jadi 3 garis,abis pencet 3 garis itu pencet copilot terus udah deh kalian bisa belajar dari ai buatan gw yang bisa apa aja.kayak misalnya kalian nanya:cara terhindar dari hacker.terus kalian nanya lagi:gimana program ai.terus kalian nanya lagi: cybersecurity itu apa.terus bisa juga nanya perkalian, tambah²an,pembagian,dll.
+terus kalo mau pantun bisa tinggal bilang kayak gini:kamu bisa pantun ga?.terus nanti langsung bisa pantun dah tuh.salam dari zahwan sang admin
